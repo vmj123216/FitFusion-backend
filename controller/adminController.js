@@ -1,7 +1,5 @@
-const jwt = require('jsonwebtoken');
 const userModel = require('../models/userModel');
 const UserStatsModel = require('../models/UserStatsModel');
-const tokenModel = require('../models/token');
 const Joi = require('joi');
 const workoutModel = require('../models/workoutModel');
 
